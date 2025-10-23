@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Bell Hotel - Reservation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to The Bell Hotel</h1>
+    <p>Your Comfort, Our Priority</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Room Categories -->
+    <div class="room">
+      <h2>Standard Room</h2>
+      <p>Comfortable and affordable. Perfect for solo travelers or short stays. Includes Wi-Fi, TV, and complimentary breakfast.</p>
+      <img src="imagesstandard.jpg" alt="Standard Room" class="room-image">
+    </div>
+
+    <div class="room">
+      <h2>Deluxe Room</h2>
+      <p>Spacious room with modern amenities. Ideal for family stay. Comes with a king-size bed, minibar, and city view.</p>
+     <img src="imagesdeluxe.jpg" alt="Deluxe Room" class="room-image">
+    </div>
+    <div class="room">
+      <h2>Suite</h2>
+      <p>Luxury suite with separate living area, plush furnishings, and premium service. Perfect for a relaxing getaway.</p>
+      <img src="imagessuite.jpg" alt="Suite" class="room-image">
+    </div>
+
+    <div class="room">
+      <h2>Apartment</h2>
+      <p>Fully furnished apartment-style room with kitchen and laundry facilities. Best for long-term stays or families.</p>
+      <img src="imagesapartment.jpg" alt="Apartment" class="room-image">
+    </div>
+
+    <!-- Booking Form -->
+    <form>
+      <form action="submit.php" method="POST">
+      <h2>Book a Room</h2>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="room">Room Type</label>
+      <select id="room" name="room" required>
+        <option value="">-- Select a Room --</option>
+        <option value="standard">Standard</option>
+        <option value="deluxe">Deluxe</option>
+        <option value="suite">Suite</option>
+        <option value="apartment">Apartment</option>
+      </select>
+
+      <label for="checkin">Check-In Date</label>
+      <input type="date" id="checkin" name="checkin" required>
+
+      <label for="checkout">Check-Out Date</label>
+      <input type="date" id="checkout" name="checkout" required>
+
+      <label for="notes">Special Requests</label>
+      <textarea id="notes" name="notes" rows="4"></textarea>
+
+      <button type="submit">Book Now</button>
+    </form>
+
+  </div>
+
+</body>
+</html>
